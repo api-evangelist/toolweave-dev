@@ -1,4 +1,4 @@
-# toolweave-dev
+# toolweave
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,140 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-toolweave-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://toolweave.dev/
+Toolweave provides an MCP gateway for large language models like Claude, ChatGPT, and Gemini, offering over 100 no‑code connectors and AI‑teammates. Users can quickly hire AI‑teammates with roles, schedules, and custom tools, integrating email, webhooks, memory, and storage. The platform enables any API to be accessed within minutes without code, supporting team collaboration and automation through a unified MCP endpoint.
+
+**Areas:** MCP gateway · AI teammates · no-code connectors
+
+## toolweave on APIs.io
+
+Everything profiled for toolweave is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/toolweave-dev/](https://apis.io/providers/toolweave-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (20)
+
+- [toolweave Admin API](https://apis.io/apis/toolweave-dev/toolweave-dev-admin-api/) — The Admin API from toolweave — 26 operation(s) for admin.
+- [toolweave Approvals API](https://apis.io/apis/toolweave-dev/toolweave-dev-approvals-api/) — The Approvals API from toolweave — 2 operation(s) for approvals.
+- [toolweave Auth API](https://apis.io/apis/toolweave-dev/toolweave-dev-auth-api/) — The Auth API from toolweave — 3 operation(s) for auth.
+- [toolweave Authorize API](https://apis.io/apis/toolweave-dev/toolweave-dev-authorize-api/) — The Authorize API from toolweave — 1 operation(s) for authorize.
+- [toolweave Blog API](https://apis.io/apis/toolweave-dev/toolweave-dev-blog-api/) — The Blog API from toolweave — 4 operation(s) for blog.
+- [toolweave Dashboard API](https://apis.io/apis/toolweave-dev/toolweave-dev-dashboard-api/) — The Dashboard API from toolweave — 95 operation(s) for dashboard.
+- [toolweave Docs API](https://apis.io/apis/toolweave-dev/toolweave-dev-docs-api/) — The Docs API from toolweave — 2 operation(s) for docs.
+- [toolweave En API](https://apis.io/apis/toolweave-dev/toolweave-dev-en-api/) — The En API from toolweave — 1 operation(s) for en.
+- [toolweave Files API](https://apis.io/apis/toolweave-dev/toolweave-dev-files-api/) — The Files API from toolweave — 1 operation(s) for files.
+- [toolweave Health API](https://apis.io/apis/toolweave-dev/toolweave-dev-health-api/) — The Health API from toolweave — 1 operation(s) for health.
+- [toolweave Hooks API](https://apis.io/apis/toolweave-dev/toolweave-dev-hooks-api/) — The Hooks API from toolweave — 4 operation(s) for hooks.
+- [toolweave Info API](https://apis.io/apis/toolweave-dev/toolweave-dev-info-api/) — The Info API from toolweave — 1 operation(s) for info.
+- [toolweave Join API](https://apis.io/apis/toolweave-dev/toolweave-dev-join-api/) — The Join API from toolweave — 1 operation(s) for join.
+- [toolweave Login API](https://apis.io/apis/toolweave-dev/toolweave-dev-login-api/) — The Login API from toolweave — 1 operation(s) for login.
+- [toolweave Me API](https://apis.io/apis/toolweave-dev/toolweave-dev-me-api/) — The Me API from toolweave — 1 operation(s) for me.
+- [toolweave Media API](https://apis.io/apis/toolweave-dev/toolweave-dev-media-api/) — The Media API from toolweave — 1 operation(s) for media.
+- [toolweave Register API](https://apis.io/apis/toolweave-dev/toolweave-dev-register-api/) — The Register API from toolweave — 1 operation(s) for register.
+- [toolweave Token API](https://apis.io/apis/toolweave-dev/toolweave-dev-token-api/) — The Token API from toolweave — 1 operation(s) for token.
+- [toolweave Toolweave API](https://apis.io/apis/toolweave-dev/toolweave-dev-toolweave-api/) — The Toolweave API from toolweave — 1 operation(s) for toolweave.
+- [toolweave .well Known API](https://apis.io/apis/toolweave-dev/toolweave-dev-well-known-api/) — The .well Known API from toolweave — 3 operation(s) for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [toolweave Agentic Access](https://apis.io/agentic-access/toolweave-dev/toolweave-dev-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Body_admin_invites_create_admin_invites_create_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-admin-invites-create-admin-invites-create-post/)
+- [Body_admin_package_update_meta_admin_packages__package_id__meta_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-admin-package-update-meta-admin-packages-package-id-meta-post/)
+- [Body_admin_packages_create_admin_packages_create_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-admin-packages-create-admin-packages-create-post/)
+- [Body_connectors_save_dashboard_connectors_save_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-connectors-save-dashboard-connectors-save-post/)
+- [Body_join_submit_join_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-join-submit-join-post/)
+- [Body_mailbox_save_dashboard_mailbox_save_post](https://apis.io/schemas/toolweave-dev/toolweave-dev-body-mailbox-save-dashboard-mailbox-save-post/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Toolweave Dev Context](https://apis.io/jsonld/toolweave-dev/toolweave-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [toolweave API Rules](https://apis.io/rules/toolweave-dev/toolweave-dev-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [toolweave Domain Security](https://apis.io/security/toolweave-dev/toolweave-dev-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://toolweave.dev/)
+- [Documentation](https://toolweave.dev/docs/user-guide)
+- [Getting started](https://toolweave.dev/join)
+- [API reference](https://toolweave.dev/docs/ai-guide)
+- [Blog](https://toolweave.dev/blog/uk)
+- [Terms of service](https://toolweave.dev/docs/terms)
+- [Privacy policy](https://toolweave.dev/docs/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.4** — developing · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.3 |
+| Contract quality | 49.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 37.4 |
+| Access clarity | 34.2 |
+
+**Agent readiness 51.3** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/toolweave-dev/](https://apis.io/providers/toolweave-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for toolweave: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/toolweave-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
